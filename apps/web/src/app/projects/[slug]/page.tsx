@@ -12,7 +12,7 @@ export default async function ProjectPage({ params }: PageProps) {
     const project = await getProjectBySlug(slug);
 
     return (
-        <main className="mx-auto max-w-5xl p-6 mt-16">
+        <main className="mx-auto max-w-5xl p-6 mt-16 py-16">
             {/* title */}
             <h1 className="text-2xl">{project.title}</h1>
             <p className="mt-4 opacity-80">Slug: {slug}</p>
@@ -49,6 +49,7 @@ export default async function ProjectPage({ params }: PageProps) {
             )}
             {/* links */}
             <div className="mt-8 flex gap-4">
+                <h3>Links</h3>
                 {project.github_link && (
                     <a
                         href={project.github_link}
