@@ -10,7 +10,7 @@
         "dev": "turbo run dev"
     },
     "devDependencies": {
-        "baseline-browser-mapping": "^2.8.32",
-        "turbo": "^2.7.2"
+        "baseline-browser-mapping": "^2.10.9",
+        "turbo": "^2.8.20"
     }
 }
